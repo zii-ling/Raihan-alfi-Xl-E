@@ -1,0 +1,133 @@
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>web Alfi</title>
+  <style>
+h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 18px;
+  color: #1565c0;
+}
+
+.card p {
+  font-size: 14px;
+  color: black;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background:#0d47a1;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav {
+  background:#1565c0;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin:0 10px;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+.hero {
+  height: 70vh;
+  background: url('photo 1.jpeg') no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 2px 2px 5px black;
+  text-align: center;
+  margin:0;
+  padding:0;
+}
+
+main {
+  background: #f5f5f5;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+footer {
+  background:#0d47a1;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Attack on Titan</h1>
+    <p>shinjwo sasageyo✊</p>
+  </header>
+
+  <nav>
+    <a href="index.html">home</a>
+    <a href="tentang.html">Profile</a>
+    <a href="visi-misi.html">visi-misi</a>
+    <a href="eskul.html" style="color: yellow">eskul</a>
+    <a href="kontak.html">kontak</a>
+  </nav>
+
+  <main>
+    <h3>Ekstrakurikuler Freedom School</h3>
+    <section class="grid">
+      <div class="card">
+        <h2>Pramuka</h2>
+        <p>Mengajarkan kedisiplinan, keberanian, dan kepemimpinan.</p>
+      </div>
+      <div class="card">
+        <h2>PMR</h2>
+        <p>Belajar kepedulian sosial dan keterampilan pertolongan pertama.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 1453 Island Eldia
+  </footer>
+</body>
+</html>

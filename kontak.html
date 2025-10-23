@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+   body {
+     margin: 0;
+     font-family: 'Poppins', sans-serif;
+     background: #f5f7fa;
+     color: #333;
+     transition: background 0.4s, color 0.4s;
+     overflow-x: hidden;
+  }
+  header {
+    background: linear-gradient(135deg, #0d47a1, #1565c0);
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  nav{
+    background:#1565c0;
+    padding: 10px;
+    text-align: center;
+  }
+  nav a{
+    color: white;
+    text-decoration: none;
+    margin:0 15px;
+    font-weight: 500;
+  }
+  nav a:hover {
+    color: yellow;
+  }
+  
+  main{
+    padding: 40px 20px;
+    text-align: center;
+  }
+  main h1 {
+    margin-bottom: 30px;
+    color: #0d47a1;
+  }
+
+  .container {
+      display: flex;
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+      overflow: hidden;
+      transition: background 0.4s, box-shadow 0.4s;
+  }
+    
+  .kiri {
+      flex: 1;
+      padding: 30px;
+      border-right: 1px solid #eee;
+      background: #f0f4ff;
+      text-align: left;
+      transition: background 0.4s;
+  }
+  .kiri h2 {
+      margin-top: 0;
+      color: #0d47a1;
+  }
+  .sosmed a {
+      display: flex;
+      align-items: center;
+      margin: 15px 0;
+      color: #333;
+      font-weight: 500;
+      text-decoration: none;
+      transition: 0.3s;
+      word-break: break-word;
+  }
+  .sosmed a i {
+      width: 35px;
+      height: 35px;
+      line-height: 35px;
+      border-radius: 50%;
+      text-align: center;
+      margin-right: 12px;
+      color: white;
+      font-size: 16px;
+      transition: all 0.4s ease;
+      transform: scale(1);
+      flex-shrink: 0;
+  }
+
+  .sosmed a:hover i {
+      transform: scale(1.2);
+      opacity: 0.9;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  }
+
+  .phone i { background: #1565c0; }
+  .email i { background: #d93025; }
+  .ig i { background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af); }
+  .fb i { background: #1877f2; }
+  .tg i { background: #0088cc; }
+
+  .sosmed a:hover {
+      transform: translateX(6px);
+  }
+    
+  .kanan {
+      flex: 1;
+      padding: 30px;
+      text-align: left;
+  }
+  .kanan h2 {
+      margin-top: 0;
+      color: #0d47a1;
+  }
+  form {
+      display: flex;
+      flex-direction: column;
+  }
+  label {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 14px;
+  }
+  input, textarea {
+      margin-top: 6px;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: 0.3s;
+      width: 100%;
+      box-sizing: border-box;
+  }
+  input:focus, textarea:focus {
+      border-color: #1565c0;
+      box-shadow: 0 0 6px rgba(21,101,192,0.4);
+      outline: none;
+  }
+  button {
+      margin-top: 20px;
+      padding: 12px;
+      border: none;
+      background: linear-gradient(135deg, #0d47a1, #1565c0);
+      color: white;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+  }
+  button:hover {
+      background: #003c8f;
+      transform: scale(1.05);
+  }
+
+  .mode-toggle {
+      margin: 40px auto;
+      display: inline-block;
+      padding: 12px 25px;
+      background: #0d47a1;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s ease;
+  }
+  .mode-toggle:hover {
+      background: #003c8f;
+      transform: scale(1.05);
+  }
+
+  /* Mode Gelap */
+  body.dark {
+      background: #121212;
+      color: #e0e0e0;
+  }
+  body.dark header {
+      background: linear-gradient(135deg, #1a237e, #283593);
+  }
+  body.dark nav {
+      background: #1a237e;
+  }
+  body.dark .container {
+      background: #1e1e1e;
+      box-shadow: 0 6px 16px rgba(255,255,255,0.05);
+  }
+  body.dark .kiri {
+      background: #232323;
+  }
+  body.dark input, 
+  body.dark textarea {
+      background: #2a2a2a;
+      border: 1px solid #555;
+      color: #e0e0e0;
+  }
+  body.dark input:focus, 
+  body.dark textarea:focus {
+      box-shadow: 0 0 6px rgba(100,181,246,0.4);
+  }
+
+  /* Fix warna sosmed di mode dark */
+  body.dark .sosmed a {
+      color: #ffffff;
+  }
+  body.dark .sosmed a:hover {
+      color: #90caf9;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+     main {
+       padding: 20px 10px;
+     }
+     .container {
+       flex-direction: column;
+       width: 100%;
+       margin: 0 auto;
+       border-radius: 0;
+     }
+     .kiri, .kanan {
+       padding: 20px;
+       border: none;
+     }
+     .kiri {
+       border-bottom: 1px solid #eee;
+     }
+     .mode-toggle {
+       margin-top: 25px;
+     }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Attack on Titan</h1>
+    <p>shinjwo sasageyo</p>
+  </header>
+  
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tentang.html">Profile</a>
+    <a href="visi-misi.html">Visi-Misi</a>
+    <a href="eskul.html">Eskul</a>
+    <a href="kontak.html" style="color:yellow">Kontak</a>
+  </nav>
+  
+  <main>
+    <h1>Hubungi Kami</h1>
+    <div class="container">
+      <div class="kiri">
+        <h2>Kontak Kami</h2>
+        <p>Silahkan hubungi kami atau ikuti media sosial kami:</p>
+        <div class="sosmed">
+          <a href="#" class="phone"><i class="fas fa-phone"></i> +62 823 2000 6718</a>
+          <a href="#" class="email"><i class="fas fa-envelope"></i> ilhamkasidik@gmail.com</a>
+          <a href="#" class="ig"><i class="fab fa-instagram"></i> Instagram</a>
+          <a href="#" class="tg"><i class="fab fa-telegram"></i> Telegram</a>
+        </div>
+      </div>
+      
+      <div class="kanan">
+        <h2>Kirim Pesan</h2>
+        <form>
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" placeholder="Masukkan nama">
+          
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Masukkan email">
+          
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" rows="4" placeholder="Tulis pesan..."></textarea>
+          
+          <button type="submit">Kirim</button>
+        </form>
+      </div>
+    </div>
+
+    <button class="mode-toggle" onclick="toggleMode()">🌙 Mode Gelap</button>
+  </main>
+
+  <script>
+    function toggleMode() {
+      const body = document.body;
+      const button = document.querySelector('.mode-toggle');
+      body.classList.toggle('dark');
+      if (body.classList.contains('dark')) {
+        button.textContent = '☀️ Mode Terang';
+      } else {
+        button.textContent = '🌙 Mode Gelap';
+      }
+    }
+  </script>
+</body>
+</html>
